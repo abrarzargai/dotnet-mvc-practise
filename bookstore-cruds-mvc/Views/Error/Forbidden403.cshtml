@@ -1,0 +1,30 @@
+@{
+    Layout = "_ErrorLayout";
+    ViewData["Title"] = "403 - Forbidden";
+}
+
+<div class="error-container">
+    <div class="error-card">
+
+        <div class="error-code">403</div>
+
+        <div class="status-badge">
+            ACCESS DENIED
+        </div>
+
+        <h2 class="error-title">
+            Forbidden
+        </h2>
+
+        <p class="error-message">
+            You do not have permission to access this resource.
+        </p>
+
+        <a asp-controller="Home"
+           asp-action="Index"
+           class="btn-purple">
+            Return Home
+        </a>
+
+    </div>
+</div>

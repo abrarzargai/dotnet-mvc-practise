@@ -1,0 +1,65 @@
+body {
+    background: #0d0d0d;
+    color: #ffffff;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.error-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.error-card {
+    background: #151515;
+    border: 1px solid #6f42c1;
+    border-radius: 20px;
+    padding: 50px;
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(111, 66, 193, 0.35);
+}
+
+.error-code {
+    font-size: 8rem;
+    font-weight: 800;
+    color: #a855f7;
+    line-height: 1;
+}
+
+.error-title {
+    font-size: 2rem;
+    margin-top: 10px;
+}
+
+.error-message {
+    color: #b3b3b3;
+    margin: 20px 0 35px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 30px;
+    background: rgba(124, 58, 237, 0.15);
+    color: #c084fc;
+    border: 1px solid #7c3aed;
+    margin: 15px 0 20px;
+}
+
+.btn-purple {
+    background: #7c3aed;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.btn-purple:hover {
+    background: #9333ea;
+    color: white;
+}

@@ -1,0 +1,45 @@
+@model List<Book>
+
+<h2>Books</h2>
+
+<a asp-action="Create" class="btn btn-success mb-3">
+    Add Book
+</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Price</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        @foreach (var book in Model)
+        {
+            <tr>
+                <td>@book.Id</td>
+                <td>@book.Name</td>
+                <td>@book.Description</td>
+                <td>@book.Price</td>
+
+                <td>
+
+                    <a asp-action="Edit" asp-route-id="@book.Id" class="btn btn-warning">
+                        Edit
+                    </a>
+
+                    <a asp-action="Delete" asp-route-id="@book.Id" class="btn btn-danger">
+                        Delete
+                    </a>
+
+                </td>
+            </tr>
+        }
+
+    </tbody>
+</table>
