@@ -60,6 +60,23 @@ dotnet ef migrations list
 dotnet ef database update
 ````
 
+##### N-tier architechture`--project` vs `--startup-project`
+
+`ApplicationDbContext` lives in **Bookstore.DataAccess** (a class library, no DI). The DI setup (`AddDbContext`, connection string) lives in **Bookstore** (the web app). So `dotnet ef` needs to be told which is which — pass a flag for whichever project you're *not* standing in:
+
+| Standing in... | Pass... |
+|---|---|
+| `Bookstore.DataAccess` | `--startup-project ../Bookstore/Bookstore.csproj` |
+| `Bookstore` | `--project ../Bookstore.DataAccess/Bookstore.DataAccess.csproj` |
+
+```bash
+# From Bookstore.DataAccess
+dotnet ef database update --startup-project ../Bookstore/Bookstore.csproj
+
+# From Bookstore
+dotnet ef migrations add AddProductAndImageToDb --project ../Bookstore.DataAccess/Bookstore.DataAccess.csproj
+```
+
 ## SQL Setting up
 ##### Switch to SQLite (Easiest for learning)
 ```bash

@@ -1,8 +1,6 @@
-using System.Diagnostics;
 using Bookstore.Models;
 using Bookstore.DataAccess.Data;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace Bookstore.Controllers
 {
